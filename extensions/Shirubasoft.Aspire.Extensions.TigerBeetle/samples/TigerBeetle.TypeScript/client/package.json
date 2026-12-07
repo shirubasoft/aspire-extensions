@@ -7,10 +7,10 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "tigerbeetle-node": "0.17.9"
+    "tigerbeetle-node": "0.18.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
+    "@types/node": "26.6.11",
     "typescript": "7.0.2"
   }
 }
